@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">mambaabel</string>
+    <string name="Healthy_recipes_strings">
+        1.Fruit salad\nA mix of fresh fruits like banana, apples and oranges.\n\n
+        2. Grilled Chicken\nLow-fat grilled chicken served with vegetables.\n\n
+        3. Vegetables Stir Fry\ncarrots, broccoli and peppers cooked lightly.\n\n
+        4. Oatmeal breakfast\nOats with milk and fruits.\n\n5. Avocado Toast\nWhole grain bread topped with avocado\n\n
+        6. Boiled Eggs\nRich in proteins and easy to prepare.\n\n7. Smoothie Bowl\nBlended fruits with yoghurt and nuts.\n\n
+        8. Brown rice and Beans\nhealthy and full of fibre.\n\n9. Baked Fish\nFish baked with lemon and spices.\n\n
+        10. Greek Yoghurt with Honey\nGood for digestion and very nutritious.</string>
+
+    <string name="nutrition">
+    Nutrition Tips\n\
+    n1. Eat a balanced diet\n
+    Include carbohydrates, proteins and healthy fat in every meal.\n\n
+    2. Stay Hydrated\nDrink plenty of water throughout the day to support body functions.\n\n
+    3. Eat more fruits and vegetables\nThey are rich in vitamins, minerals and fibres.\n\n
+    4. Choose whole grains\nOpt for brown rice and whole meat instead of refined grains.\n\n
+    5. Limit Sugar Intake\nReduce consumption of sugary drinks or snacks.\n\n
+    6. Include proteins in meals\nEat foods like eggs, beans, fish and lean meat.\n\n
+    7. Reduce Salt Intake\nToo much salt increases risk of high blood pressure.\n\n
+    8. Eat Healthy Fats\nChoose sources like fats, oils and avocados\n\n
+    9. Dont skip Breakfast\nStart your day with a healthy meal for energy and to maintain focus.\n\n
+    10. practice portion control\nAvoid over-eating by eating moderate portions.
+    </string>
+    <string name="meditation">Meditation Guide\n\n
+    1. Find a quiet space\nChoose a quiet peaceful place where you wont be disturbed.\n\n
+        2. Sit Comfortably\nSit in a relaxed position with your back straight.\n\n
+        3. Focus On Your Breathe\nBreathe in slowly through your nose and out through your mouth.\n\n
+        4. Be present\nLet go of thoughts about the past and future and stay in the moment.\n\n
+        5. Start Small\nBegin with 5-10minutes and gradually increase your time.\n\n
+        6. Use a calm mindset\nDont force your thoughts away, just observe them and let them pass.\n\n
+        7. Practice regularly\nMeditate daily to increase mental clarity and build consistency.\n\n
+        8. Relax your body\nRelease tension from your shoulders, neck and face.\n\n
+        9. Try Guided meditation\nListen to calming instructions if you are a beginner.\n\n
+        10. End Gently\nSlowly open your eyes and take a moment before you return back to the day.
+        
+    </string>
+
+</resources>
